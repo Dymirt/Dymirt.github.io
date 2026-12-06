@@ -1,5 +1,9 @@
 const translations = {
   "en": {
+    "legalKicker": "Open-source contribution",
+    "legalTitle": "Pseudonymization for Polish public procurement documents",
+    "legalText": "I extended a Python library to mask identifiers and organization names, including values split across lines. I provided a shared API for the command-line and graphical interfaces and added regression tests after maintainer review.",
+    "legalResult": "I reconstructed the full extracted text from the pseudonymization map for all 198 PDFs in the audit.",
     "bigMacKicker": "Interactive tool · Open data",
     "bigMacText": "A price and purchasing-power calculator comparing countries, currencies and data from 1986–2026.",
     "bigMacResultLabel": "Value over time",
@@ -145,6 +149,10 @@ const translations = {
     "modernizationBenefit": "Faster data retrieval"
   },
   "pl": {
+    "legalKicker": "Wkład w projekt open source",
+    "legalTitle": "Pseudonimizacja polskich dokumentów zamówień publicznych",
+    "legalText": "Rozbudowałem bibliotekę Python o reguły maskowania identyfikatorów i nazw podmiotów, także wtedy, gdy tekst jest rozbity na kilka wierszy. Ujednoliciłem API dla interfejsu wiersza poleceń i interfejsu graficznego. Po recenzji opiekuna projektu rozszerzyłem testy regresji.",
+    "legalResult": "W 198 plikach PDF odtworzyłem z mapy pseudonimizacji pełny tekst odczytany przez narzędzie.",
     "bigMacKicker": "Interaktywne narzędzie · Otwarte dane",
     "bigMacText": "Kalkulator cen i siły nabywczej: kraje, waluty i dane z lat 1986–2026.",
     "bigMacResultLabel": "Wartość w czasie",
@@ -290,6 +298,10 @@ const translations = {
     "modernizationBenefit": "Szybsze pobieranie danych"
   },
   "it": {
+    "legalKicker": "Contributo open source",
+    "legalTitle": "Pseudonimizzazione dei documenti polacchi sugli appalti pubblici",
+    "legalText": "Ho esteso una libreria Python per mascherare identificativi e nomi di organizzazioni, anche quando il testo è suddiviso su più righe. Ho introdotto un’API comune per le interfacce a riga di comando e grafica e ho aggiunto test di regressione dopo la revisione del responsabile del progetto.",
+    "legalResult": "Ho ricostruito il testo estratto di tutti i 198 PDF analizzati a partire dalla mappa di pseudonimizzazione.",
     "bigMacKicker": "Strumento interattivo · Dati aperti",
     "bigMacText": "Calcolatore di prezzi e potere d’acquisto: paesi, valute e dati dal 1986 al 2026.",
     "bigMacResultLabel": "Valore nel tempo",
