@@ -90,6 +90,8 @@ h1, h2, h3 { word-spacing: .11em; }
 .mentoring-callout-copy h2 { margin-top: 1.4rem; max-width: 38rem; font-size: clamp(2.5rem, 5.4vw, 4.8rem); font-weight: 600; line-height: .96; letter-spacing: -.055em; }
 .mentoring-callout-copy > p:not(.eyebrow) { margin-top: 1.6rem; max-width: 34rem; line-height: 1.75; color: #9aa4b2; }
 .mentoring-callout-copy .button-primary { margin-top: 2rem; }
+.mentoring-certificate-link { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; margin-top: .75rem; font-size: .875rem; line-height: 1.5; color: #d59a6a; }
+.mentoring-certificate-link:hover { text-decoration: underline; text-underline-offset: .25rem; }
 .mentoring-callout-visual { position: relative; min-height: 28rem; overflow: hidden; background: #d7d6d0; }
 .mentoring-callout-visual img { height: 100%; width: 100%; object-fit: cover; object-position: 50% 52%; }
 .mentoring-callout-visual figcaption { position: absolute; left: 1rem; right: 1rem; bottom: 1rem; border-radius: 999px; background: rgba(11,14,19,.85); padding: .7rem 1rem; text-align: center; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .62rem; letter-spacing: .06em; color: #f1eee8; backdrop-filter: blur(10px); }
@@ -119,6 +121,12 @@ h1, h2, h3 { word-spacing: .11em; }
 .mentor-event-role { width: 100%; margin-top: 2rem; border-top: 1px solid rgba(255,255,255,.1); padding-top: 1.25rem; }
 .mentor-event-role span { display: block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .62rem; text-transform: uppercase; letter-spacing: .15em; color: #a6b0be; }
 .mentor-event-role strong { display: block; margin-top: .6rem; line-height: 1.55; color: #d59a6a; }
+.mentor-certificate { display: flex; align-items: center; gap: 1.25rem; margin-top: 1.25rem; border: 1px solid rgba(255,255,255,.1); border-radius: 1.25rem; background: #121720; padding: 1.5rem; scroll-margin-top: 6rem; transition: border-color .2s ease; }
+.mentor-certificate:hover { border-color: rgba(213,154,106,.65); }
+.mentor-certificate img { flex: none; width: 4rem; height: auto; border-radius: .25rem; }
+.mentor-certificate-copy { display: grid; min-width: 0; gap: .45rem; font-size: .8rem; line-height: 1.6; color: #9aa4b2; }
+.mentor-certificate-copy strong { font-size: 1rem; color: #f1eee8; }
+.mentor-certificate-cta { color: #d59a6a; font-weight: 700; }
 .mentor-section { margin-inline: auto; max-width: 88rem; padding: 7rem 1.25rem; }
 .mentor-section-heading { max-width: 52rem; }
 .mentor-section-heading h2 { margin-top: 1.2rem; font-size: clamp(2.55rem, 5.4vw, 4.8rem); font-weight: 600; line-height: .97; letter-spacing: -.055em; }
