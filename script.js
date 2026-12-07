@@ -1,5 +1,10 @@
 const translations = {
   "en": {
+    "heroCrm": "CRM query: 1,336 → 113 ms",
+    "heroImport": "Client data import",
+    "heroKsef": "KSeF integration",
+    "recruitingSubject": "Integration & Implementation Engineer opportunity",
+    "recruitingContact": "Talk about a role",
     "legalKicker": "Open-source contribution",
     "legalTitle": "Pseudonymization for Polish public procurement documents",
     "legalText": "I extended a Python library to mask identifiers and organization names, including values split across lines. I provided a shared API for the command-line and graphical interfaces and added regression tests after maintainer review.",
@@ -10,9 +15,9 @@ const translations = {
     "bigMacResult": "Two amounts, one reference point.",
     "bigMacNote": "Comparisons backed by cited data sources.",
     "bigMacCta": "Open the calculator ↗",
-    "metaTitle": "Dmytro Kolida | System development, optimization & recovery",
-    "metaDescription": "I combine an entrepreneur's perspective with technical delivery to develop systems, remove bottlenecks and restore control.",
-    "ogDescription": "I combine an entrepreneur's perspective with technical delivery to develop systems, remove bottlenecks and restore control.",
+    "metaTitle": "Dmytro Kolida | Integration & Implementation Engineer",
+    "metaDescription": "I implement API integrations and automate data flows in production business systems. REST API, SQL, Python, testing, and production troubleshooting.",
+    "ogDescription": "I implement API integrations and automate data flows in production business systems. REST API, SQL, Python, testing, and production troubleshooting.",
     "skip": "Skip to content",
     "navLabel": "Main navigation",
     "homeLabel": "Dmytro Kolida, home",
@@ -26,10 +31,10 @@ const translations = {
     "location": "Poland / remote",
     "context": "Business thinking + technical delivery",
     "ownership": "OWNERSHIP: END → END",
-    "role": "System Development, Optimization & Recovery",
-    "heroTitle": "I develop systems.<br><span class=\"text-acid\">I turn operational chaos into control.</span>",
-    "heroDescription": "I help businesses develop existing systems, reduce manual work and restore stable operations. I combine business ownership with hands-on engineering.",
-    "exploreWork": "Explore selected work",
+    "role": "REST API · SQL · Python",
+    "heroTitle": "Integration &amp;<br><span class=\"text-acid\">Implementation Engineer</span>",
+    "heroDescription": "I implement API integrations and automate data flows in production business systems. I follow through with testing and production troubleshooting.",
+    "exploreWork": "See selected work",
     "startConversation": "Describe your system problem",
     "metricBackend": "Backend systems",
     "metricProduction": "Production operations",
@@ -150,6 +155,11 @@ const translations = {
     "modernizationBenefit": "Faster data retrieval"
   },
   "pl": {
+    "heroCrm": "Zapytanie CRM: 1336 → 113 ms",
+    "heroImport": "Import danych klientów",
+    "heroKsef": "Integracja KSeF",
+    "recruitingSubject": "Rekrutacja: integracje i wdrożenia IT",
+    "recruitingContact": "Porozmawiajmy o pracy",
     "legalKicker": "Wkład w projekt open source",
     "legalTitle": "Pseudonimizacja polskich dokumentów zamówień publicznych",
     "legalText": "Rozbudowałem bibliotekę Python o reguły maskowania identyfikatorów i nazw podmiotów, także wtedy, gdy tekst jest rozbity na kilka wierszy. Ujednoliciłem API dla interfejsu wiersza poleceń i interfejsu graficznego. Po recenzji opiekuna projektu rozszerzyłem testy regresji.",
@@ -160,9 +170,9 @@ const translations = {
     "bigMacResult": "Dwie kwoty, jeden punkt odniesienia.",
     "bigMacNote": "Porównania oparte na danych ze wskazanymi źródłami.",
     "bigMacCta": "Otwórz kalkulator ↗",
-    "metaTitle": "Dmytro Kolida | Rozwój systemów, optymalizacja i stabilizacja",
-    "metaDescription": "Łączę perspektywę przedsiębiorcy z wykonaniem technicznym: rozwijam systemy, usuwam wąskie gardła i pomagam odzyskać kontrolę.",
-    "ogDescription": "Łączę perspektywę przedsiębiorcy z wykonaniem technicznym: rozwijam systemy, usuwam wąskie gardła i pomagam odzyskać kontrolę.",
+    "metaTitle": "Dmytro Kolida | Integration & Implementation Engineer",
+    "metaDescription": "Wdrażam integracje API i automatyzuję przepływy danych w działających systemach biznesowych. REST API, SQL, Python, testowanie i diagnostyka produkcji.",
+    "ogDescription": "Wdrażam integracje API i automatyzuję przepływy danych w działających systemach biznesowych. REST API, SQL, Python, testowanie i diagnostyka produkcji.",
     "skip": "Przejdź do treści",
     "navLabel": "Główna nawigacja",
     "homeLabel": "Dmytro Kolida, strona główna",
@@ -176,10 +186,10 @@ const translations = {
     "location": "Polska / zdalnie",
     "context": "Myślenie biznesowe + wykonanie techniczne",
     "ownership": "ODPOWIEDZIALNOŚĆ: END TO END",
-    "role": "Rozwój systemów, optymalizacja i stabilizacja",
-    "heroTitle": "Rozwijam systemy.<br><span class=\"text-acid\">Zamieniam chaos operacyjny w kontrolę.</span>",
-    "heroDescription": "Pomagam firmom rozwijać istniejące systemy, ograniczać ręczną pracę i przywracać stabilne działanie. Łączę doświadczenie przedsiębiorcy z wykonaniem technicznym.",
-    "exploreWork": "Zobacz wybrane realizacje",
+    "role": "REST API · SQL · Python",
+    "heroTitle": "Integration &amp;<br><span class=\"text-acid\">Implementation Engineer</span>",
+    "heroDescription": "Wdrażam integracje API i automatyzuję przepływy danych w działających systemach biznesowych. Łączę wdrożenia z testowaniem i diagnostyką produkcji.",
+    "exploreWork": "Zobacz realizacje",
     "startConversation": "Opisz problem z systemem",
     "metricBackend": "Systemy backendowe",
     "metricProduction": "Utrzymanie produkcji",
@@ -300,6 +310,11 @@ const translations = {
     "modernizationBenefit": "Szybsze pobieranie danych"
   },
   "it": {
+    "heroCrm": "Query CRM: 1.336 → 113 ms",
+    "heroImport": "Importazione dati clienti",
+    "heroKsef": "Integrazione KSeF",
+    "recruitingSubject": "Opportunità di lavoro: integrazioni e implementazione",
+    "recruitingContact": "Parliamo di lavoro",
     "legalKicker": "Contributo open source",
     "legalTitle": "Pseudonimizzazione dei documenti polacchi sugli appalti pubblici",
     "legalText": "Ho esteso una libreria Python per mascherare identificativi e nomi di organizzazioni, anche quando il testo è suddiviso su più righe. Ho introdotto un’API comune per le interfacce a riga di comando e grafica e ho aggiunto test di regressione dopo la revisione del responsabile del progetto.",
@@ -310,9 +325,9 @@ const translations = {
     "bigMacResult": "Due importi, un riferimento comune.",
     "bigMacNote": "Confronti basati su dati con fonti indicate.",
     "bigMacCta": "Apri il calcolatore ↗",
-    "metaTitle": "Dmytro Kolida | Sviluppo, ottimizzazione e stabilizzazione dei sistemi",
-    "metaDescription": "Unisco la prospettiva imprenditoriale all'esecuzione tecnica per sviluppare sistemi, rimuovere colli di bottiglia e ripristinare il controllo.",
-    "ogDescription": "Unisco la prospettiva imprenditoriale all'esecuzione tecnica per sviluppare sistemi, rimuovere colli di bottiglia e ripristinare il controllo.",
+    "metaTitle": "Dmytro Kolida | Integration & Implementation Engineer",
+    "metaDescription": "Realizzo integrazioni API e automatizzo i flussi di dati nei sistemi aziendali in produzione. REST API, SQL, Python, test e diagnosi.",
+    "ogDescription": "Realizzo integrazioni API e automatizzo i flussi di dati nei sistemi aziendali in produzione. REST API, SQL, Python, test e diagnosi.",
     "skip": "Vai al contenuto",
     "navLabel": "Navigazione principale",
     "homeLabel": "Dmytro Kolida, pagina iniziale",
@@ -326,10 +341,10 @@ const translations = {
     "location": "Polonia / da remoto",
     "context": "Pensiero imprenditoriale + esecuzione tecnica",
     "ownership": "RESPONSABILITÀ: END → END",
-    "role": "Sviluppo, ottimizzazione e stabilizzazione dei sistemi",
-    "heroTitle": "Sviluppo sistemi.<br><span class=\"text-acid\">Trasformo il caos operativo in controllo.</span>",
-    "heroDescription": "Aiuto le aziende a sviluppare i sistemi esistenti, ridurre il lavoro manuale e ripristinare la stabilità operativa. Unisco esperienza imprenditoriale e lavoro tecnico.",
-    "exploreWork": "Scopri i progetti selezionati",
+    "role": "REST API · SQL · Python",
+    "heroTitle": "Integration &amp;<br><span class=\"text-acid\">Implementation Engineer</span>",
+    "heroDescription": "Realizzo integrazioni API e automatizzo i flussi di dati nei sistemi aziendali in produzione. Seguo il rilascio, i test e la diagnosi dei problemi in produzione.",
+    "exploreWork": "Scopri i progetti",
     "startConversation": "Descrivi il problema del tuo sistema",
     "metricBackend": "Sistemi backend",
     "metricProduction": "Gestione dei sistemi in produzione",
@@ -496,7 +511,8 @@ function applyLanguage(language) {
   });
 
   document.querySelectorAll('[data-contact-link]').forEach((link) => {
-    link.href = 'mailto:kolidadmytro@gmail.com?subject=' + encodeURIComponent(copy.contactSubject);
+    const subject = link.dataset.contactLink === 'recruiting' ? copy.recruitingSubject : copy.contactSubject;
+    link.href = 'mailto:dmytrokolida@gmail.com?subject=' + encodeURIComponent(subject);
   });
 
   try {
@@ -524,11 +540,11 @@ if ('IntersectionObserver' in window) {
 
 copyButton?.addEventListener('click', async () => {
   try {
-    await navigator.clipboard.writeText('kolidadmytro@gmail.com');
+    await navigator.clipboard.writeText('dmytrokolida@gmail.com');
     toast.classList.add('show');
     window.setTimeout(() => toast.classList.remove('show'), 1800);
   } catch {
-    window.location.href = 'mailto:kolidadmytro@gmail.com';
+    window.location.href = 'mailto:dmytrokolida@gmail.com';
   }
 });
 
